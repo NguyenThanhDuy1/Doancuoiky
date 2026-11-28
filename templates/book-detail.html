@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ef">
+    <title>Chi tiết sách - 2611 Bookstore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="book-detail.css">
+    <script src="../data/book-catalog.js" defer></script>
+    <script src="book-detail.js" defer></script>
+  </head>
+  <body class="book-detail-page">
+    <div class="announcement">
+      <p>GÓC ĐỌC SINH VIÊN <span>·</span> Ưu đãi học tập đang chờ bạn khám phá</p>
+    </div>
+
+    <header class="site-header">
+      <div class="header-main page-shell">
+        <a class="brand" href="../index.html" aria-label="2611 Bookstore - về trang chủ">
+          <span class="brand-mark" aria-hidden="true"><span>26</span><span>11</span></span>
+          <span class="brand-name">2611<span>BOOKSTORE</span></span>
+        </a>
+        <form class="header-search" action="../index.html" role="search">
+          <label class="sr-only" for="detail-search">Tìm sách, tác giả</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="detail-search" name="search" type="search" placeholder="Tìm sách, tác giả..." autocomplete="off">
+          <button type="submit">Tìm kiếm</button>
+        </form>
+        <div class="header-actions">
+          <a class="header-action" href="../index.html#account" aria-label="Tài khoản">
+            <span class="action-icon" aria-hidden="true">♙</span>
+            <span class="action-label">Tài khoản</span>
+          </a>
+          <a class="header-action cart-action" href="../index.html#products" aria-label="Xem giỏ hàng">
+            <span class="action-icon cart-icon" aria-hidden="true">▱</span>
+            <span class="action-label">Giỏ hàng</span>
+            <span class="cart-count" id="detail-cart-count" aria-live="polite">0</span>
+          </a>
+        </div>
+      </div>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <div class="page-shell nav-inner">
+          <a class="catalog-link" href="../index.html#categories"><span aria-hidden="true">☰</span> Danh mục sách</a>
+          <a href="../index.html">Trang chủ</a>
+          <a href="../index.html#products">Sách bán chạy</a>
+          <a href="../index.html#student-picks">Góc sinh viên</a>
+          <span class="nav-note">Đọc để đi xa hơn <span aria-hidden="true">✦</span></span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="detail-breadcrumb page-shell" aria-label="Đường dẫn">
+        <a href="../index.html">Trang chủ</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#products">Sách</a>
+        <span aria-hidden="true">/</span>
+        <span id="detail-breadcrumb-current">Đang tải...</span>
+      </nav>
+
+      <section class="book-detail-shell page-shell" id="book-detail-shell" aria-live="polite">
+        <div class="detail-loading">Đang tải thông tin sách...</div>
+      </section>
+
+      <section class="detail-related page-shell" aria-labelledby="related-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Gợi ý tiếp theo</p>
+            <h2 id="related-title">Cuốn sách <em>đồng hành</em></h2>
+          </div>
+          <a class="text-link" href="../index.html#products">Xem tất cả <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="detail-related-grid" id="detail-related-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-bottom">
+        <span>© 2026 2611Bookstore180202.com</span>
+        <a href="../index.html">Về trang chủ</a>
+      </div>
+    </footer>
+
+    <div class="toast-region" id="detail-toast-region" aria-live="polite"></div>
+  </body>
+</html>
